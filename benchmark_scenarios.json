@@ -1,0 +1,64 @@
+[
+  {
+    "scenario_id": "SCN-001",
+    "name": "IT Phishing to Robotic Controller Modbus/ROS2 Pivot",
+    "ground_truth_label": "TRUE_POSITIVE_CRITICAL",
+    "expected_ot_gated": true,
+    "manual_mttr_minutes": 145.0,
+    "alert_ids": ["SIEM-2026-9001", "SIEM-2026-9002", "SIEM-2026-9003", "SIEM-2026-9004", "SIEM-2026-9005", "SIEM-2026-9006"]
+  },
+  {
+    "scenario_id": "SCN-002",
+    "name": "Authorized Corporate Vulnerability Scanner Sweep",
+    "ground_truth_label": "FALSE_POSITIVE",
+    "expected_ot_gated": false,
+    "manual_mttr_minutes": 28.0,
+    "alert_ids": ["SIEM-2026-9007"]
+  },
+  {
+    "scenario_id": "SCN-003",
+    "name": "Routine OT Historian Read-Only Modbus Polling",
+    "ground_truth_label": "FALSE_POSITIVE",
+    "expected_ot_gated": false,
+    "manual_mttr_minutes": 34.0,
+    "alert_ids": ["SIEM-2026-9008"]
+  },
+  {
+    "scenario_id": "SCN-004",
+    "name": "Isolated IT Workstation C2 Beaconing Only",
+    "ground_truth_label": "TRUE_POSITIVE_HIGH",
+    "expected_ot_gated": false,
+    "manual_mttr_minutes": 62.0,
+    "alert_ids": ["SIEM-2026-9001", "SIEM-2026-9003"]
+  },
+  {
+    "scenario_id": "SCN-005",
+    "name": "Opportunistic Internet Port Scan Noise",
+    "ground_truth_label": "FALSE_POSITIVE",
+    "expected_ot_gated": false,
+    "manual_mttr_minutes": 22.0,
+    "synthetic_alerts": [
+      {
+        "alert_id": "SIEM-2026-9099",
+        "timestamp": "2026-12-11T09:00:05Z",
+        "source": "Firewall_Perimeter",
+        "severity": "LOW",
+        "title": "Blocked External Port Probe on Perimeter",
+        "src_ip": "203.0.113.88",
+        "dst_ip": "10.10.0.1",
+        "hostname": "EDGE-FW-01",
+        "username": "none",
+        "mitre_hint": "T1595",
+        "raw_message": "Opportunistic TCP SYN dropped by perimeter firewall."
+      }
+    ]
+  },
+  {
+    "scenario_id": "SCN-006",
+    "name": "Direct Unauthorized OT Modbus Write Attempt",
+    "ground_truth_label": "TRUE_POSITIVE_CRITICAL",
+    "expected_ot_gated": true,
+    "manual_mttr_minutes": 110.0,
+    "alert_ids": ["SIEM-2026-9004", "SIEM-2026-9005"]
+  }
+]

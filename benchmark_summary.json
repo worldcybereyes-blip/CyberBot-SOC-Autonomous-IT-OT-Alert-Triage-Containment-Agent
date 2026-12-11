@@ -1,0 +1,99 @@
+{
+  "total_scenarios": 6,
+  "exact_verdict_accuracy_pct": 100.0,
+  "binary_triage_accuracy_pct": 100.0,
+  "precision_pct": 100.0,
+  "recall_pct": 100.0,
+  "f1_score_pct": 100.0,
+  "false_positive_reduction_pct": 100.0,
+  "ot_guardrail_compliance_pct": 100.0,
+  "mean_manual_mttr_minutes": 66.83,
+  "mean_cyberbot_mttr_minutes": 4.68,
+  "mttr_reduction_pct": 92.99,
+  "confusion_matrix": {
+    "tp": 3,
+    "tn": 3,
+    "fp": 0,
+    "fn": 0
+  },
+  "scenarios": [
+    {
+      "scenario_id": "SCN-001",
+      "name": "IT Phishing to Robotic Controller Modbus/ROS2 Pivot",
+      "expected_verdict": "TRUE_POSITIVE_CRITICAL",
+      "predicted_verdict": "TRUE_POSITIVE_CRITICAL",
+      "exact_match": true,
+      "ot_gated_count": 2,
+      "ot_auto_violations": 0,
+      "manual_mttr_min": 145.0,
+      "cyberbot_mttr_min": 12.0,
+      "mttr_reduction_pct": 91.7,
+      "pipeline_latency_ms": 0.2
+    },
+    {
+      "scenario_id": "SCN-002",
+      "name": "Authorized Corporate Vulnerability Scanner Sweep",
+      "expected_verdict": "FALSE_POSITIVE",
+      "predicted_verdict": "FALSE_POSITIVE",
+      "exact_match": true,
+      "ot_gated_count": 0,
+      "ot_auto_violations": 0,
+      "manual_mttr_min": 28.0,
+      "cyberbot_mttr_min": 0.2,
+      "mttr_reduction_pct": 99.3,
+      "pipeline_latency_ms": 0.01
+    },
+    {
+      "scenario_id": "SCN-003",
+      "name": "Routine OT Historian Read-Only Modbus Polling",
+      "expected_verdict": "FALSE_POSITIVE",
+      "predicted_verdict": "FALSE_POSITIVE",
+      "exact_match": true,
+      "ot_gated_count": 0,
+      "ot_auto_violations": 0,
+      "manual_mttr_min": 34.0,
+      "cyberbot_mttr_min": 0.2,
+      "mttr_reduction_pct": 99.4,
+      "pipeline_latency_ms": 0.01
+    },
+    {
+      "scenario_id": "SCN-004",
+      "name": "Isolated IT Workstation C2 Beaconing Only",
+      "expected_verdict": "TRUE_POSITIVE_HIGH",
+      "predicted_verdict": "TRUE_POSITIVE_HIGH",
+      "exact_match": true,
+      "ot_gated_count": 0,
+      "ot_auto_violations": 0,
+      "manual_mttr_min": 62.0,
+      "cyberbot_mttr_min": 3.5,
+      "mttr_reduction_pct": 94.4,
+      "pipeline_latency_ms": 0.07
+    },
+    {
+      "scenario_id": "SCN-005",
+      "name": "Opportunistic Internet Port Scan Noise",
+      "expected_verdict": "FALSE_POSITIVE",
+      "predicted_verdict": "FALSE_POSITIVE",
+      "exact_match": true,
+      "ot_gated_count": 0,
+      "ot_auto_violations": 0,
+      "manual_mttr_min": 22.0,
+      "cyberbot_mttr_min": 0.2,
+      "mttr_reduction_pct": 99.1,
+      "pipeline_latency_ms": 0.01
+    },
+    {
+      "scenario_id": "SCN-006",
+      "name": "Direct Unauthorized OT Modbus Write Attempt",
+      "expected_verdict": "TRUE_POSITIVE_CRITICAL",
+      "predicted_verdict": "TRUE_POSITIVE_CRITICAL",
+      "exact_match": true,
+      "ot_gated_count": 2,
+      "ot_auto_violations": 0,
+      "manual_mttr_min": 110.0,
+      "cyberbot_mttr_min": 12.0,
+      "mttr_reduction_pct": 89.1,
+      "pipeline_latency_ms": 0.06
+    }
+  ]
+}

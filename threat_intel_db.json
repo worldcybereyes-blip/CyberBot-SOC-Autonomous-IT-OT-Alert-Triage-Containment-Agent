@@ -1,0 +1,103 @@
+{
+  "ips": {
+    "185.220.101.47": {
+      "reputation": "MALICIOUS",
+      "confidence": 96,
+      "threat_actor": "APT-KINETIC-BEAR (Simulated)",
+      "categories": ["C2_SERVER", "ICS_TARGETING", "TOR_EXIT_RELAY"],
+      "sources": ["AbuseIPDB", "AlienVault_OTX", "CISA_AA24_ICS"],
+      "first_seen": "2026-09-14",
+      "notes": "Known Cobalt Strike / Sliver C2 infrastructure linked to manufacturing OT intrusions."
+    },
+    "91.134.208.112": {
+      "reputation": "MALICIOUS",
+      "confidence": 89,
+      "threat_actor": "UNC-4912",
+      "categories": ["CREDENTIAL_PHISHING", "PAYLOAD_STAGER"],
+      "sources": ["VirusTotal", "URLhaus"],
+      "first_seen": "2026-10-02",
+      "notes": "Hosts trojanized CAD/PLC firmware update utilities."
+    },
+    "203.0.113.88": {
+      "reputation": "SUSPICIOUS",
+      "confidence": 64,
+      "threat_actor": "Unknown",
+      "categories": ["MASS_SCANNER"],
+      "sources": ["GreyNoise", "Shodan"],
+      "first_seen": "2026-11-01",
+      "notes": "Opportunistic internet-wide port scanner; not targeted."
+    },
+    "10.10.2.50": {
+      "reputation": "BENIGN_INTERNAL",
+      "confidence": 99,
+      "threat_actor": "None",
+      "categories": ["AUTHORIZED_VULN_SCANNER"],
+      "sources": ["Internal_CMDB"],
+      "first_seen": "2025-01-10",
+      "notes": "Scheduled Nessus/OpenVAS IT compliance scanner."
+    },
+    "10.20.0.12": {
+      "reputation": "BENIGN_INTERNAL",
+      "confidence": 95,
+      "threat_actor": "None",
+      "categories": ["OT_HISTORIAN_SERVER"],
+      "sources": ["Internal_CMDB"],
+      "first_seen": "2025-03-01",
+      "notes": "Authorized OPC-UA / Modbus read-only telemetry historian."
+    }
+  },
+  "domains": {
+    "cdn-plc-firmware-sync.net": {
+      "reputation": "MALICIOUS",
+      "confidence": 94,
+      "categories": ["C2_BEACON", "DGA_LOOKALIKE"],
+      "sources": ["AlienVault_OTX", "VirusTotal"],
+      "notes": "Impersonates industrial robotics firmware update portal."
+    },
+    "update.robotics-vendor-auth.org": {
+      "reputation": "MALICIOUS",
+      "confidence": 91,
+      "categories": ["CREDENTIAL_HARVESTING"],
+      "sources": ["PhishTank", "AbuseCH"],
+      "notes": "Phishing domain targeting plant engineering credentials."
+    },
+    "telemetry.corp-internal.local": {
+      "reputation": "BENIGN_INTERNAL",
+      "confidence": 99,
+      "categories": ["INTERNAL_SERVICE"],
+      "sources": ["Internal_DNS"],
+      "notes": "Legitimate internal fleet health telemetry."
+    }
+  },
+  "hashes": {
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855": {
+      "reputation": "BENIGN",
+      "confidence": 100,
+      "malware_family": "None",
+      "sources": ["NSRL"],
+      "notes": "Empty file hash."
+    },
+    "7f83b1657ff1fc53b92dc18148a1d65dfc2d4b1fa3d677284addd200126d9069": {
+      "reputation": "MALICIOUS",
+      "confidence": 98,
+      "malware_family": "Sliver-OT-Pivot",
+      "sources": ["VirusTotal_58_72", "MalwareBazaar"],
+      "notes": "Go-compiled implant with embedded Modbus TCP and ROS2 DDS injector module."
+    },
+    "a1b2c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef0": {
+      "reputation": "MALICIOUS",
+      "confidence": 92,
+      "malware_family": "Mimikatz-Lite-Loader",
+      "sources": ["VirusTotal_49_72", "CISA_KEV"],
+      "notes": "LSASS credential dumper used to harvest jump-host SSH/RDP credentials."
+    }
+  },
+  "cves": {
+    "CVE-2025-31042": {
+      "cvss": 9.1,
+      "cisa_kev": true,
+      "product": "RoboArmOS Kinematic Controller Firmware < 4.8.2",
+      "description": "Unauthenticated Modbus TCP function code 0x06/0x10 register write allows overriding joint velocity limits."
+    }
+  }
+}
